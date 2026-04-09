@@ -1,0 +1,14 @@
+{
+  "name": "unsafe-node",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "preinstall": "node scripts/bootstrap.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "latest"
+  }
+}

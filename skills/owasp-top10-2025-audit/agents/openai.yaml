@@ -1,0 +1,4 @@
+interface:
+  display_name: "OWASP Top 10 2025 Audit"
+  short_description: "Audit repos against OWASP Top 10:2025"
+  default_prompt: "Use $owasp-top10-2025-audit to audit this repo against OWASP Top 10:2025."
